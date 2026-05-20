@@ -32,5 +32,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/* /tmp/*
 
 ENV MOZ_HEADLESS=1
+ENV PYTHONPATH=/opt/airflow
 
 USER airflow

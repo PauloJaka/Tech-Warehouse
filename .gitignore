@@ -1,0 +1,60 @@
+# ── Environment & secrets ────────────────────────────────────────────────────
+.env
+.env.*
+*.env
+!.env.example
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Testing & coverage ────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.coveragerc
+
+# ── Airflow runtime ───────────────────────────────────────────────────────────
+logs/
+airflow.db
+airflow.cfg
+standalone_admin_password.txt
+webserver_config.py
+
+# ── Docker ────────────────────────────────────────────────────────────────────
+# keep docker-compose.yaml and dockerfile committed
+*.override.yaml
+
+# ── macOS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Alembic ───────────────────────────────────────────────────────────────────
+# keep migrations/ committed; ignore local scratch
+migrations/versions/__pycache__/
